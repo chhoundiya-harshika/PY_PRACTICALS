@@ -1,10 +1,27 @@
-class Student:
-    def __init__(self,marks):
-        self.marks=marks
+# class Student:
+#     def __init__(self,marks):
+#         self.marks=marks
     
-    def __add__(self,other):
-        return self.marks + other.marks
+#     def __add__(self,other):
+#         return self.marks + other.marks
 
-s1=Student(99)
-s2=Student(98)
-print(s1+s2)
+# s1=Student(99)
+# s2=Student(98)
+# print(s1+s2)
+
+class A:
+    def __init__(self,a):
+        self.a=a 
+    
+    def __gt__(self,other):
+        return self.a > other.a
+   
+a1=int(input("enter a number"))
+a2=int(input("enter a number"))
+if a1 > a2:
+    print("obj a1 is greater!!")
+else:
+    print("obj a2 is greater!!")
+    
+        
+        
