@@ -1,15 +1,28 @@
-class Engine:
-    def start(self):
-        print("engine started!!")
+# class Engine:
+#     def start(self):
+#         print("engine started!!")
     
-class Car:
+# class Car:
+#     def __init__(self):
+#         self.engine = Engine()
+    
+#     def drive(self):
+#         self.engine.start()
+#         print("car moving")
+    
+# c= Car()
+# c.drive()
+    
+class Account:
+    def display(self):
+        print("Account Details!")
+    
+class Bank:
     def __init__(self):
-        self.engine = Engine()
+        self.acc=Account()
     
-    def drive(self):
-        self.engine.start()
-        print("car moving")
+    def show(self):
+        self.acc.display()
     
-c= Car()
-c.drive()
-        
+b=Bank()
+b.show()
