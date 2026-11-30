@@ -27,9 +27,16 @@
 # b=Bank()
 # b.show()
 
-class Calculator:
+# class Calculator:
+    
+#     @staticmethod
+#     def area_rectangle(length, breadth):
+#         return length*breadth
+# print(Calculator.area_rectangle(6,2))
+
+class Temperature:
     
     @staticmethod
-    def area_rectangle(length, breadth):
-        return length*breadth
-print(Calculator.area_rectangle(6,2))
+    def celcius_to_fahrenheit(c):
+        return (c*9/5)+32
+print(Temperature.celcius_to_fahrenheit(88))
