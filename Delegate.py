@@ -13,16 +13,23 @@
 # c= Car()
 # c.drive()
     
-class Account:
-    def display(self):
-        print("Account Details!")
+# class Account:
+#     def display(self):
+#         print("Account Details!")
     
-class Bank:
-    def __init__(self):
-        self.acc=Account()
+# class Bank:
+#     def __init__(self):
+#         self.acc=Account()
     
-    def show(self):
-        self.acc.display()
+#     def show(self):
+#         self.acc.display()
     
-b=Bank()
-b.show()
+# b=Bank()
+# b.show()
+
+class Calculator:
+    
+    @staticmethod
+    def area_rectangle(length, breadth):
+        return length*breadth
+print(Calculator.area_rectangle(6,2))
